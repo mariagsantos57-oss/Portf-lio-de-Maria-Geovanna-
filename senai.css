@@ -81,6 +81,34 @@ h1::after {
     transform: scale(1.03);
 }
 
+.eixo {
+    margin-bottom: 40px;
+}
+
+.eixo h2 {
+    color: white;
+    text-align: center;
+    font-size: 28px;
+    font-weight: 500;
+    margin-bottom: 25px;
+    letter-spacing: 0.5px;
+}
+
+.eixo h2 a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 25px;
+    border: 1px solid rgba(255,255,255,0.35);
+    border-radius: 30px;
+    transition: all 0.3s;
+    background: rgba(255,255,255,0.08);
+}
+
+.eixo h2 a:hover {
+    background: rgba(255,255,255,0.18);
+    border-color: rgba(255,255,255,0.6);
+}
+
 .nav-voltar {
     display: flex;
     justify-content: center;
@@ -111,6 +139,10 @@ h1::after {
 @media (max-width: 768px) {
     h1 {
         font-size: 28px;
+    }
+
+    .eixo h2 {
+        font-size: 22px;
     }
 
     .atividades img {
